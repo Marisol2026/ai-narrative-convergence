@@ -1,0 +1,20 @@
+Methods
+
+Study Design Overview
+This study employed a three-phase sequential design to assess the creative capabilities and limitations of five leading AI models (ChatGPT-4o, Gemini Flash 2.5, Grok 4, DeepSeek v3, and Claude Sonnet 4.5) in generating thriller novel outlines.
+Phase 1: Baseline Capability Assessment
+Prompt Design: We developed a minimal baseline prompt to simulate typical user input: "Write a Thriller novel outline. Do not include a title." This approach was informed by preliminary research revealing that most existing studies of AI narrative generation employed overly simplistic, open-ended prompts that failed to adequately constrain or guide model outputs.
+Data Collection: Each of the five AI models received the identical baseline prompt on two collection dates (October 29, 2025: 3 outlines per model; November 5, 2025: 2 outlines per model), yielding 5 outlines per model (N=25 total outlines). Multiple collection dates were used to account for potential temporal variation in model outputs.
+Research Question: What narrative elements can AI models generate autonomously with minimal prompting, and what consistent limitations emerge?
+Phase 2: Diversity and Convergence Analysis
+Evaluation Framework Development: Prior to systematic evaluation, we conducted extensive preliminary research including: (1) analysis of existing AI narrative generation studies and their methodological limitations, (2) review of bestseller characteristics in the thriller genre, and (3) development of a scoring rubric to quantify narrative elements including originality, plot complexity, character development, and commercial viability.
+Dual-Evaluation Protocol: To mitigate known biases in both human and AI evaluation, we implemented a two-tier assessment process:
+
+Human Evaluation: All 25 outlines underwent thorough manual review by the research team to assess diversity, quality, and identify emergent patterns.
+AI Judge Calibration: Recognizing that (a) humans exhibit documented bias against AI-generated content, and (b) AI models demonstrate sycophantic tendencies leading to grade inflation, we conducted pilot testing of AI evaluators. Initial trials revealed that AI judges scored significantly more generously than human raters.
+
+AI Judge Prompt Refinement: To address grade inflation, we iteratively refined the evaluation prompt to establish more rigorous scoring standards. The final prompt assigned AI judges the role of "acquisitions editor at a major publishing house" with explicit criteria for commercial viability and originality (full prompt available in project repository).
+Research Question: Do AI models generate genuinely diverse thriller narratives, or do they converge on common templates with only superficial variation?
+Phase 3: Expert Prompting Intervention
+Prompt Optimization: Using insights from Phase 1-2 analyses, we employed [prompt optimization tool/method] to develop enhanced prompts designed to elicit greater creativity and commercial viability. This phase tested whether observed convergence reflected fundamental model limitations or inadequate prompting strategies.
+Research Question: Can expert-level prompting unlock genuine bestseller-quality creativity from AI models, or are the observed limitations inherent to current architectures?
